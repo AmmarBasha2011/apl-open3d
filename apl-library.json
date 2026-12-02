@@ -1,0 +1,18 @@
+{
+  "name": "open3d",
+  "version": "1.0.0",
+  "title": "مكتبة open3d للغة APL",
+  "description": "معالجة البيانات ثلاثية الأبعاد. كلمات عربية للغة APL تلف حزمة open3d.",
+  "entry": "open3d_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "open3d"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "open3d"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-open3d"
+}
